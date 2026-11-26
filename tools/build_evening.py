@@ -39,7 +39,7 @@ for a, b in [('src="img/', 'src="../img/'), ('url(img/', 'url(../img/'), ('url(f
 rep('<a class="l" href="#day">The day</a>', '<a class="l" href="#day">Evening</a>')
 rep('<p class="lead">WE CANNOT WAIT TO CELEBRATE WITH YOU</p>', '<p class="lead">JOIN US FOR THE EVENING CELEBRATION</p>')
 rep('<p class="day">SATURDAY <span>1ST MAY 2027</span></p>', '<p class="day">SATURDAY <span>1ST MAY 2027</span></p>\n      <p class="from">FROM 6PM</p>')
-rep('.hero .rule{width:min(360px', '.hero .from{font-family:var(--f-bold);font-size:clamp(22px,3vw,30px);letter-spacing:.08em;margin:10px 0 0;color:var(--ink-soft)}\n.hero .rule{width:min(360px')
+rep('.hero .rule{width:min(360px', '.hero .from{font-family:var(--f-bold);font-size:clamp(22px,3vw,30px);letter-spacing:.08em;margin:10px 0 0;color:var(--ink)}\n.hero .rule{width:min(360px')
 
 # --- the evening timeline (4 stops)
 rep('<h2 class="h2">The Day</h2>', '<h2 class="h2">The Evening</h2>')
