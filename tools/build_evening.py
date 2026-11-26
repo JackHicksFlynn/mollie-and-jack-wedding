@@ -67,7 +67,7 @@ rep('but we hope to enjoy cocktail hour on the cobbled decking area outside (wea
     'with a cobbled decking area outside for when you need some fresh air (weather permitting!).')
 
 # --- RSVP goes to the evening form
-rep('your invitation, and let us know about any dietary requirements.</p>', 'your invitation.</p>')
+rep('individually, and please let us know about any dietary requirements.</p>', 'individually.</p>')
 rep('var RSVP_LINK = "https://forms.gle/1hGS7iT6AvZytamd6";', f'var RSVP_LINK = "{EVENING_FORM}";')
 
 leftover = [w for w in ("Ceremony", "ceremony", "1:00pm", "12:15pm", "cocktail hour") if w in s]
