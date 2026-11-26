@@ -128,6 +128,9 @@ hr.brush{border:0;height:14px;background:url(../img/rule.png) center/contain no-
 .cards .h3{margin-bottom:10px}
 .cards p{font-size:16px}
 .cards .feature{background:var(--ink);color:var(--on-ink)}
+.cards .dc-title{font-family:var(--f-bold);font-weight:400;letter-spacing:.06em;font-size:1.15em;margin-bottom:6px}
+.cards .feature p + p{margin-top:10px}
+.cards .feature .dc-title + p{margin-top:0}
 .dc{font-family:var(--f-bold);font-weight:400;letter-spacing:.04em}
 @media (min-width:640px){.cards{grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}}
 @media (min-width:640px) and (max-width:1099px){.cards > div:last-child:nth-child(odd){grid-column:1 / -1}}
@@ -272,7 +275,9 @@ footer .sky{width:max(100%,640px);max-width:none;position:relative;left:50%;tran
         <div class="cards">
           <div class="feature">
             <h3 class="h3">DRESS CODE</h3>
-            <p><span class="dc">LONDON CHIC.</span> We do love a bit of colour, so don&rsquo;t be shy!</p>
+            <p class="dc-title">LONDON CHIC</p>
+            <p>It&rsquo;s smart, so suits and dresses, please!</p>
+            <p>We do love a bit of colour, so don&rsquo;t be shy!</p>
           </div>
           <div>
             <h3 class="h3">ADULTS ONLY</h3>
